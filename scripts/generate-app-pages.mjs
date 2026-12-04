@@ -78,7 +78,7 @@ const graph = { '@context': 'https://schema.org', '@graph': [
   { '@type': 'ItemList', name: 'PAUL CRP apps and games', numberOfItems: apps.length, itemListElement: apps.map((app, i) => ({ '@type': 'ListItem', position: i + 1, name: app.name, url: 'https://paulcrp.com/apps/' + app.slug + '/' })) }
 ] };
 // Homepage deal banner, reusable for any sale (Black Week, Christmas, ...).
-// To run one: set `enabled: true`, update the texts, `ends`, `campaign` (the App Store ct tag) and `offers`, then rebuild.
+// To run one: set `enabled: true`, update the texts, `ends`, `campaign` (the App Store ct tag) and `dealOffers` below, then rebuild.
 // While enabled it shows only until `ends`; assets/js/redesign.js also hides it after that time, even before a rebuild.
 // Last used: Black Week 2026 (22 Nov to 1 Dec 2026).
 const deal = {
