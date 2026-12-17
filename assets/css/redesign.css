@@ -346,3 +346,16 @@ html.is-scrolling { scroll-behavior: auto !important; }
 .deal-chevron { width: 18px; height: 18px; transition: transform .25s var(--ease); }
 .deal-more-toggle[aria-expanded="true"] .deal-chevron { transform: rotate(180deg); }
 @media (max-width: 860px) { .deal-grid-more { margin-top: 10px; } .deal-more-toggle { margin-top: 14px; } }
+/* About page: facts list in the site's line-and-label style. */
+.about-page .detail-hero { max-width: 720px; margin: 177px auto 0; text-align: center; }
+.about-page .detail-tagline,.about-page .detail-description { margin-inline: auto; }
+.about-more { margin-top: 18px; }
+.facts-list { max-width: 720px; margin: 28px auto 0; text-align: left; border-top: 1px solid var(--line); }
+.facts-list div { display: grid; grid-template-columns: 150px minmax(0,1fr); gap: 20px; padding-block: 15px; border-bottom: 1px solid var(--line); font-size: 14px; line-height: 1.7; }
+.facts-list dt { color: var(--muted); font-weight: 500; }
+.facts-list dd { color: var(--navy); margin: 0; }
+.facts-list a { text-decoration: underline; text-underline-offset: 3px; }
+.about-websites .studio-websites { max-width: 720px; }
+@media (max-width:600px) { .facts-list div { grid-template-columns: 1fr; gap: 2px; } }
+
+@media (max-width:640px) { .about-page .detail-hero { margin-top: 137px; } }

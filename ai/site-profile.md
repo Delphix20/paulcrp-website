@@ -3,7 +3,8 @@
 ## Entity
 
 - **Name:** Paul CRP
-- **Legal/personal identity:** PAUL CRP
+- **Developer:** Paul Crapatureanu (the developer name shown on the App Store)
+- **About page:** https://paulcrp.com/about/
 - **Entity type:** Independent app development studio and iOS developer
 - **Canonical URL:** https://paulcrp.com/
 - **Primary language:** English

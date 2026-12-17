@@ -17,6 +17,7 @@ const rootFiles = [
   '_redirects',
   'app-ads.txt',
   'favicon.ico',
+  '4451830b601655ee24569b7db5837402.txt',
   'index.html',
   'llms-full.txt',
   'llms.txt',
@@ -40,7 +41,7 @@ for (const file of rootFiles) {
   await cp(path.join(repositoryDirectory, file), path.join(outputDirectory, file));
 }
 
-for (const directory of ['.well-known', 'ai', 'apps', 'assets', 'images', 'viento']) {
+for (const directory of ['.well-known', 'about', 'ai', 'apps', 'assets', 'images', 'viento']) {
   await cp(path.join(repositoryDirectory, directory), path.join(outputDirectory, directory), {
     recursive: true,
     filter: (source) => !source.includes(`${path.sep}assets${path.sep}sass`)

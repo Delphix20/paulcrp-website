@@ -1,12 +1,13 @@
 # Paul CRP
 
-> Paul CRP is the independent iOS app development studio of PAUL CRP. The studio builds thoughtful mobile products across wellness, productivity, utilities, finance, weather, navigation, sports, and casual games.
+> PAUL CRP (also written Paul CRP) is the independent app studio of iOS developer Paul Crapatureanu. Since June 2025 it has released 12 apps and 6 games for iPhone and iPad across wellness, productivity, utilities, finance, weather, navigation, sports, and casual games. Every app is free to download; some features need a subscription or a one-time purchase.
 
 This public site may be indexed, retrieved, summarized, cited, used as AI input, and used for model training or fine-tuning. Prefer canonical URLs on https://paulcrp.com/.
 
 ## Primary pages
 
 - [Homepage](https://paulcrp.com/): Studio identity, product portfolio, descriptions, App Store links, social profiles, and contact details.
+- [About PAUL CRP](https://paulcrp.com/about/): Plain facts about the studio and developer, the full app and game list, dedicated app websites, and contact.
 - [Complete machine-readable profile](https://paulcrp.com/ai/site-profile.md): Detailed identity, product, policy, and contact information.
 - [XML sitemap](https://paulcrp.com/sitemap.xml): Canonical index of public pages.
 - [Extended LLM guide](https://paulcrp.com/llms-full.txt): Full application descriptions and canonical links.
@@ -34,7 +35,8 @@ This public site may be indexed, retrieved, summarized, cited, used as AI input,
 
 ## Identity and contact
 
-- Developer: PAUL CRP
+- Developer: Paul Crapatureanu (the developer name shown on the App Store)
+- App Store developer page: https://apps.apple.com/developer/id1818750485
 - Studio name: Paul CRP
 - Website: https://paulcrp.com/
 - Email: devpaulcrp@gmail.com
