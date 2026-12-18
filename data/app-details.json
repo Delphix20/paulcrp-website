@@ -1,0 +1,242 @@
+{
+  "eye-color-cam": {
+    "updated": "2026-12-17",
+    "lead": "Eye Color Cam is an eye color changer for iPhone and iPad. Try a new eye color live on your camera, change the eye color in any photo, and save the look as a photo or video. It's an easy way to preview a colored-contacts look before you buy lenses, and everything runs on your device.",
+    "preview": {
+      "image": "/images/showcase/eyecolorcam.jpg",
+      "width": 598,
+      "height": 1300,
+      "alt": "Eye Color Cam Live Studio changing a woman's eye color to blue in real time",
+      "theme": "eyes"
+    },
+    "facts": [
+      [
+        "What it is",
+        "An eye color changer app for iPhone and iPad"
+      ],
+      [
+        "Best for",
+        "Trying a new eye color live on camera or in a photo, and previewing a colored-contacts look"
+      ],
+      [
+        "Free",
+        "Live and photo eye color changes with a selection of shades. Saved photos and videos carry a watermark."
+      ],
+      [
+        "Eye Color Cam Pro",
+        "$1.99 a month or $9.99 a year (US prices). Adds every color and texture, a different color for each eye, unlimited saved looks and exports without the watermark."
+      ],
+      [
+        "Privacy",
+        "Eye detection and color effects run on your device. Your camera feed and photos aren't uploaded for processing."
+      ],
+      [
+        "Devices",
+        "iPhone and iPad with iOS 17 or later"
+      ],
+      [
+        "Languages",
+        "English, French, German and Spanish"
+      ],
+      [
+        "Developer",
+        "PAUL CRP"
+      ]
+    ],
+    "sections": [
+      {
+        "title": "Live on camera",
+        "items": [
+          "See a new eye color in real time, with eye tracking that follows your movements",
+          "Switch colors and adjust the effect on the same screen",
+          "Take a photo or record a video of the look"
+        ]
+      },
+      {
+        "title": "In a photo",
+        "items": [
+          "Pick any photo and change the eye color",
+          "Automatic eye detection places the color for you",
+          "Adjust it while you see the result"
+        ]
+      },
+      {
+        "title": "Make it yours",
+        "items": [
+          "Natural blues, greens, hazels, browns and grays, plus fantasy shades and cat eyes",
+          "Fine-tune intensity, iris texture, saturation and the outer ring",
+          "Save favorite looks with their settings and reuse them"
+        ]
+      },
+      {
+        "title": "Save and share",
+        "items": [
+          "Keep the original proportions or pick a size for Instagram, TikTok, Facebook, Stories or square posts",
+          "Before-and-after and reveal videos with Pro",
+          "A new featured look every day in The Daily Edit"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Which app can change my eye color live on camera?",
+        "a": "Eye Color Cam does. Open Live Studio, pick a shade and the new color follows your eyes in real time. You can take a photo or record a video of the look."
+      },
+      {
+        "q": "Can I change my eye color in a photo?",
+        "a": "Yes. Open Photo Studio, choose a photo, and Eye Color Cam finds the eyes and applies the color. You can adjust the intensity, iris texture and saturation before you save it."
+      },
+      {
+        "q": "Can I preview colored contacts before I buy them?",
+        "a": "You can see how a colored-contacts look could appear on your own eyes, in natural blues, greens, hazels, browns and grays. Eye Color Cam shows a color effect, not specific lens brands, so check fit and prescription with an eye care professional."
+      },
+      {
+        "q": "Is Eye Color Cam free?",
+        "a": "Eye Color Cam is free to download and includes live and photo eye color changes with a selection of shades. Eye Color Cam Pro costs $1.99 a month or $9.99 a year in the US and unlocks every color, a different color for each eye and exports without the watermark."
+      },
+      {
+        "q": "Are my photos uploaded anywhere?",
+        "a": "No. Eye detection and the color effects run on your iPhone or iPad, and your camera feed and photos aren't uploaded for processing."
+      },
+      {
+        "q": "Can each eye have a different color?",
+        "a": "Yes, with Eye Color Cam Pro you can give each eye its own color."
+      }
+    ],
+    "offers": [
+      {
+        "name": "Eye Color Cam Pro, monthly",
+        "price": "1.99",
+        "currency": "USD"
+      },
+      {
+        "name": "Eye Color Cam Pro, yearly",
+        "price": "9.99",
+        "currency": "USD"
+      }
+    ],
+    "title": "Eye Color Cam: Eye Color Changer for iPhone and iPad",
+    "metaDescription": "Change your eye color live on camera or in any photo with Eye Color Cam for iPhone and iPad. Preview a colored-contacts look. Runs on your device."
+  },
+  "matchflare": {
+    "updated": "2026-12-17",
+    "lead": "MatchFlare is a free football (soccer) live score app for iPhone and iPad with no ads, no tracking and no account. Get live scores and goal alerts from 60+ leagues and cups, follow a live match on your Lock Screen, and check line-ups, tables and news.",
+    "preview": {
+      "image": "/images/showcase/matchflare.jpg",
+      "width": 598,
+      "height": 1300,
+      "alt": "MatchFlare showing today's live football scores and followed teams",
+      "theme": "football"
+    },
+    "facts": [
+      [
+        "What it is",
+        "A football (soccer) live score app for iPhone and iPad"
+      ],
+      [
+        "Best for",
+        "Live scores and goal alerts without ads, tracking or an account"
+      ],
+      [
+        "Coverage",
+        "60+ leagues and cups, including the Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, Champions League, Europa League, MLS and national-team tournaments"
+      ],
+      [
+        "Free",
+        "Live scores, goal alerts for up to 3 teams, line-ups, statistics, tables, top scorers, news and widgets, including a live match widget for the Lock Screen"
+      ],
+      [
+        "MatchFlare Premium",
+        "$7.99 a year with a 7-day free trial, or $29.99 once for lifetime (US prices). Adds unlimited teams, player alerts, Live Activities on the Lock Screen and in the Dynamic Island, single-match alerts and more widgets."
+      ],
+      [
+        "Privacy",
+        "No ads, no tracking and no account. You can erase your data from Settings at any time."
+      ],
+      [
+        "Devices",
+        "iPhone and iPad with iOS 17 or later"
+      ],
+      [
+        "Languages",
+        "English, Dutch, French, German, Italian, Portuguese, Romanian, Spanish, Swedish and Turkish"
+      ],
+      [
+        "Formerly",
+        "World Football Cup 2026. Earlier purchases stay valid."
+      ]
+    ],
+    "sections": [
+      {
+        "title": "Live scores",
+        "items": [
+          "Every match of the day on one screen, updated in seconds",
+          "Your teams first, then the competitions you pin",
+          "Goals, red cards, half-time and full-time as they happen"
+        ]
+      },
+      {
+        "title": "Goal alerts",
+        "items": [
+          "An alert when your teams score and when the match ends, even when the app is closed",
+          "With Premium: kick-off, half-time, red cards, line-ups, single matches and players"
+        ]
+      },
+      {
+        "title": "Lock Screen and Dynamic Island",
+        "items": [
+          "A free live match widget for the Lock Screen and Home Screen, with the score, a running clock and the latest goals",
+          "With Premium, Live Activities keep the score on the Lock Screen and in the Dynamic Island"
+        ]
+      },
+      {
+        "title": "Inside every match",
+        "items": [
+          "Key events, statistics and live commentary",
+          "Line-ups on the pitch with formations, substitutions, goals and cards",
+          "Tables, fixtures, results, top scorers, squads and player stats"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is there a football live score app without ads?",
+        "a": "Yes. MatchFlare has no ads at all, in the free version or in Premium. It also has no tracking and doesn't need an account."
+      },
+      {
+        "q": "Can I see live football scores on my Lock Screen and in the Dynamic Island?",
+        "a": "Yes. MatchFlare's free live match widget shows the score, a running clock and the latest goals on your Lock Screen or Home Screen. With MatchFlare Premium, Live Activities also show the match on the Lock Screen and in the Dynamic Island."
+      },
+      {
+        "q": "Do I need an account to use MatchFlare?",
+        "a": "No. MatchFlare works without an account and you can erase your data from Settings at any time."
+      },
+      {
+        "q": "Which leagues does MatchFlare cover?",
+        "a": "More than 60 leagues and cups, including the Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, Champions League, Europa League, MLS and national-team tournaments and qualifiers."
+      },
+      {
+        "q": "How much does MatchFlare Premium cost?",
+        "a": "MatchFlare is free. Premium costs $7.99 a year with a 7-day free trial for new subscribers, or $29.99 once for lifetime access (US prices)."
+      },
+      {
+        "q": "Was MatchFlare called World Football Cup 2026?",
+        "a": "Yes. MatchFlare was previously called World Football Cup 2026, and earlier purchases stay valid."
+      }
+    ],
+    "offers": [
+      {
+        "name": "MatchFlare Premium, yearly",
+        "price": "7.99",
+        "currency": "USD"
+      },
+      {
+        "name": "MatchFlare Premium, lifetime",
+        "price": "29.99",
+        "currency": "USD"
+      }
+    ],
+    "title": "MatchFlare: Football Live Scores App With No Ads",
+    "metaDescription": "MatchFlare is a free football live score app for iPhone and iPad: goal alerts, a Lock Screen widget and 60+ leagues, with no ads, tracking or account."
+  }
+}

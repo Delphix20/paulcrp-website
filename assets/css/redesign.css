@@ -359,3 +359,10 @@ html.is-scrolling { scroll-behavior: auto !important; }
 @media (max-width:600px) { .facts-list div { grid-template-columns: 1fr; gap: 2px; } }
 
 @media (max-width:640px) { .about-page .detail-hero { margin-top: 137px; } }
+/* App page details: features and FAQ reuse the facts list. */
+.feature-list ul { margin: 0; padding-left: 18px; }
+.feature-list li + li { margin-top: 4px; }
+.faq-list div { grid-template-columns: minmax(0,1fr); gap: 4px; }
+.faq-list dt { color: var(--navy); font-weight: 600; }
+.faq-list dd { color: #697486; }
+.page-updated { font-size: 12px; color: var(--muted); margin-top: 18px; }

@@ -9,8 +9,13 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const apps = JSON.parse(await readFile(path.join(root, 'data/apps.json'), 'utf8'));
 const today = new Date().toISOString().slice(0, 10);
 const git = args => { try { return execFileSync('git', args, { cwd: root, encoding: 'utf8' }).trim(); } catch { return ''; } };
-function lastmod(file) {
-  if (git(['status', '--porcelain', '--', file])) return today;
+// The stylesheet link carries a content hash (?v=...), so a CSS change touches every page;
+// that alone is not a content change and does not move the date.
+const normalize = html => html.replace(/redesign\.css\?v=[0-9a-f]+/g, 'redesign.css');
+async function lastmod(file) {
+  const committed = git(['show', 'HEAD:' + file]);
+  const current = await readFile(path.join(root, file), 'utf8').catch(() => '');
+  if (!committed || normalize(committed.trim()) !== normalize(current.trim())) return today;
   return git(['log', '-1', '--format=%cs', '--', file]) || today;
 }
 const pages = [
@@ -19,7 +24,7 @@ const pages = [
   ...apps.map(app => ({ url: 'https://paulcrp.com/apps/' + app.slug + '/', file: 'apps/' + app.slug + '/index.html', changefreq: 'monthly', priority: '0.8' }))
 ];
 const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-  + pages.map(p => '  <url>\n    <loc>' + p.url + '</loc>\n    <lastmod>' + lastmod(p.file) + '</lastmod>\n    <changefreq>' + p.changefreq + '</changefreq>\n    <priority>' + p.priority + '</priority>\n  </url>\n').join('')
+  + (await Promise.all(pages.map(async p => ({ ...p, date: await lastmod(p.file) })))).map(p => '  <url>\n    <loc>' + p.url + '</loc>\n    <lastmod>' + p.date + '</lastmod>\n    <changefreq>' + p.changefreq + '</changefreq>\n    <priority>' + p.priority + '</priority>\n  </url>\n').join('')
   + '</urlset>\n';
 await writeFile(path.join(root, 'sitemap.xml'), xml);
 console.log('Wrote sitemap.xml with ' + pages.length + ' URLs.');
