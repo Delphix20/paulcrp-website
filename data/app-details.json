@@ -119,8 +119,8 @@
     "metaDescription": "Change your eye color live on camera or in any photo with Eye Color Cam for iPhone and iPad. Preview a colored-contacts look. Runs on your device."
   },
   "matchflare": {
-    "updated": "2026-12-17",
-    "lead": "MatchFlare is a free football (soccer) live score app for iPhone and iPad with no ads, no tracking and no account. Get live scores and goal alerts from 60+ leagues and cups, follow a live match on your Lock Screen, and check line-ups, tables and news.",
+    "updated": "2026-12-19",
+    "lead": "MatchFlare is a free football (soccer) live score app for iPhone and iPad with no ads, no tracking and no account. Get live scores and goal alerts from 60+ leagues and cups, follow a live match on your Lock Screen, check line-ups, tables and news, and add matches to your calendar.",
     "preview": {
       "image": "/images/showcase/matchflare.jpg",
       "width": 598,
@@ -143,11 +143,11 @@
       ],
       [
         "Free",
-        "Live scores, goal alerts for up to 3 teams, line-ups, statistics, tables, top scorers, news and widgets, including a live match widget for the Lock Screen"
+        "Live scores, goal alerts for up to 3 teams, line-ups, statistics, tables, top scorers, news and widgets, including a live match widget for the Lock Screen. Also Siri and Shortcuts, Spotlight search, a Live scores button for Control Center and Add to Calendar"
       ],
       [
         "MatchFlare Premium",
-        "$7.99 a year with a 7-day free trial, or $29.99 once for lifetime (US prices). Adds unlimited teams, player alerts, Live Activities on the Lock Screen and in the Dynamic Island, single-match alerts and more widgets."
+        "$7.99 a year with a 7-day free trial, or $29.99 once for lifetime (US prices). Adds unlimited teams, player alerts, Live Activities that start by themselves at kick-off on the Lock Screen and in the Dynamic Island, single-match alerts and more widgets."
       ],
       [
         "Privacy",
@@ -186,7 +186,8 @@
         "title": "Lock Screen and Dynamic Island",
         "items": [
           "A free live match widget for the Lock Screen and Home Screen, with the score, a running clock and the latest goals",
-          "With Premium, Live Activities keep the score on the Lock Screen and in the Dynamic Island"
+          "Tap to refresh a widget without opening the app, and switch between your teams' live matches when several play at once",
+          "With Premium, Live Activities start by themselves at kick-off and keep the score on the Lock Screen and in the Dynamic Island"
         ]
       },
       {
@@ -194,7 +195,16 @@
         "items": [
           "Key events, statistics and live commentary",
           "Line-ups on the pitch with formations, substitutions, goals and cards",
-          "Tables, fixtures, results, top scorers, squads and player stats"
+          "Tables, fixtures, results, top scorers, squads and player stats",
+          "Add any upcoming match to your calendar, with kick-off time, venue and a reminder 30 minutes before"
+        ]
+      },
+      {
+        "title": "Siri, Spotlight and Control Center",
+        "items": [
+          "Ask Siri when your team plays next, or for the live scores, and get the answer out loud. Both also work in the Shortcuts app",
+          "Your followed teams show up in Spotlight search and open straight on the team's page",
+          "A Live scores button for Control Center, the Lock Screen or the Action button (iOS 18 and later). With Premium, another button starts a Live Activity for your team"
         ]
       }
     ],
@@ -206,6 +216,18 @@
       {
         "q": "Can I see live football scores on my Lock Screen and in the Dynamic Island?",
         "a": "Yes. MatchFlare's free live match widget shows the score, a running clock and the latest goals on your Lock Screen or Home Screen. With MatchFlare Premium, Live Activities also show the match on the Lock Screen and in the Dynamic Island."
+      },
+      {
+        "q": "Is there a football app that adds matches to my calendar?",
+        "a": "Yes. In MatchFlare, every upcoming match has a calendar button. It adds the match with the kick-off time, venue and competition, a reminder 30 minutes before, and a link back to the match in the app. It's free."
+      },
+      {
+        "q": "Can I ask Siri when my team plays next?",
+        "a": "Yes. With MatchFlare you can say \"When does Bayern play next in MatchFlare\" or \"Live scores in MatchFlare\", and Siri answers out loud. It works for the teams you follow and any other team you name, and both are also actions in the Shortcuts app. It's free."
+      },
+      {
+        "q": "Do Live Activities start automatically for my team?",
+        "a": "Yes, with MatchFlare Premium. At kick-off, your followed teams' matches appear on the Lock Screen and in the Dynamic Island by themselves, without opening the app. You can turn this off in Settings."
       },
       {
         "q": "Do I need an account to use MatchFlare?",
