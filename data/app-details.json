@@ -28,7 +28,7 @@
       ],
       [
         "Privacy",
-        "Eye detection and color effects run on your device. Your camera feed and photos aren't uploaded for processing."
+        "Everything happens on your device. Your camera feed and photos aren't uploaded."
       ],
       [
         "Devices",
@@ -47,7 +47,7 @@
       {
         "title": "Live on camera",
         "items": [
-          "See a new eye color in real time, with eye tracking that follows your movements",
+          "See a new eye color in real time, even as you move and blink",
           "Switch colors and adjust the effect on the same screen",
           "Take a photo or record a video of the look"
         ]
@@ -56,7 +56,7 @@
         "title": "In a photo",
         "items": [
           "Pick any photo and change the eye color",
-          "Automatic eye detection places the color for you",
+          "Try as many shades as you like on the same photo",
           "Adjust it while you see the result"
         ]
       },
@@ -84,7 +84,7 @@
       },
       {
         "q": "Can I change my eye color in a photo?",
-        "a": "Yes. Open Photo Studio, choose a photo, and Eye Color Cam finds the eyes and applies the color. You can adjust the intensity, iris texture and saturation before you save it."
+        "a": "Yes. Open Photo Studio, choose a photo and pick a color. You can adjust the intensity, iris texture and saturation before you save it."
       },
       {
         "q": "Can I preview colored contacts before I buy them?",
@@ -96,7 +96,7 @@
       },
       {
         "q": "Are my photos uploaded anywhere?",
-        "a": "No. Eye detection and the color effects run on your iPhone or iPad, and your camera feed and photos aren't uploaded for processing."
+        "a": "No. Everything happens on your iPhone or iPad, and your camera feed and photos aren't uploaded."
       },
       {
         "q": "Can each eye have a different color?",
