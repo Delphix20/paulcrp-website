@@ -125,14 +125,14 @@
   {
     "slug": "eye-color-cam",
     "anchor": "eyecolorcam-card",
-    "name": "Eye Color Cam: Live Filters",
+    "name": "Eye Color Changer Cam: Filters",
     "shortName": "Eye Color Cam",
-    "description": "Transform your eye color instantly with AR. Choose from 30 shades and textures to create realistic color changes and explore your perfect look.",
+    "description": "Eye Color Cam is an eye color changer for iPhone and iPad. Try 70 eye colors live on your camera, record videos, or change the eye color in any photo.",
     "category": "MultimediaApplication",
     "genre": "Photo & Video",
     "image": "eyecolorcam-icon",
-    "appStoreUrl": "https://apps.apple.com/app/eye-color-cam-live-filters/id6752640752",
-    "imageVersion": "fb752bd96eee"
+    "appStoreUrl": "https://apps.apple.com/app/eye-color-changer-cam-filters/id6752640752",
+    "imageVersion": "2906d6eb13df"
   },
   {
     "slug": "dash-pal",

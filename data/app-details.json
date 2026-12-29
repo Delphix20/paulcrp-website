@@ -1,12 +1,12 @@
 {
   "eye-color-cam": {
-    "updated": "2026-12-17",
-    "lead": "Eye Color Cam is an eye color changer for iPhone and iPad. Try a new eye color live on your camera, change the eye color in any photo, and save the look as a photo or video. It's an easy way to preview a colored-contacts look before you buy lenses, and everything runs on your device.",
+    "updated": "2026-12-29",
+    "lead": "Eye Color Cam is an eye color changer for iPhone and iPad. Try 70 eye colors live on your camera, record videos, or change the eye color in any photo. It works like a virtual try-on for colored contacts, and everything runs on your device.",
     "preview": {
-      "image": "/images/showcase/eyecolorcam.jpg",
+      "image": "/images/showcase/eyecolorcam.jpg?v=4",
       "width": 598,
       "height": 1300,
-      "alt": "Eye Color Cam Live Studio changing a woman's eye color to blue in real time",
+      "alt": "Eye Color Cam before and after: a woman's brown eyes changed to blue",
       "theme": "eyes"
     },
     "facts": [
@@ -19,16 +19,20 @@
         "Trying a new eye color live on camera or in a photo, and previewing a colored-contacts look"
       ],
       [
+        "Eye colors",
+        "70 shades: natural blues, greens, hazels, browns, grays and ambers, plus gold, purple, pink, red, black and cat eyes"
+      ],
+      [
         "Free",
-        "Live and photo eye color changes with a selection of shades. Saved photos and videos carry a watermark."
+        "Try every shade live. Take photos and videos with 8 of them, with a small watermark."
       ],
       [
         "Eye Color Cam Pro",
-        "$1.99 a month or $9.99 a year (US prices). Adds every color and texture, a different color for each eye, unlimited saved looks and exports without the watermark."
+        "$1.99 a month, $9.99 a year, or $29.99 once for Lifetime (US prices). Adds photos and videos with all 70 shades, a different color for each eye, unlimited saved looks, no watermark, and the Compare, Shade Card and Reveal exports."
       ],
       [
         "Privacy",
-        "Everything happens on your device. Your camera feed and photos aren't uploaded."
+        "Everything happens on your device. Your photos and videos aren't uploaded. No ads and no account."
       ],
       [
         "Devices",
@@ -36,7 +40,11 @@
       ],
       [
         "Languages",
-        "English, French, German and Spanish"
+        "32 languages, including English, Spanish, French, German, Portuguese, Japanese, Chinese, Arabic and Hindi"
+      ],
+      [
+        "Version",
+        "4.0, released in December 2026"
       ],
       [
         "Developer",
@@ -47,60 +55,78 @@
       {
         "title": "Live on camera",
         "items": [
-          "See a new eye color in real time, even as you move and blink",
-          "Switch colors and adjust the effect on the same screen",
-          "Take a photo or record a video of the look"
+          "See any shade on your own face before you take the picture",
+          "Use the front or back camera, with a 3 or 10 second timer and zoom",
+          "Compare the new color with your real eye color",
+          "Take photos and record videos of the look"
         ]
       },
       {
         "title": "In a photo",
         "items": [
-          "Pick any photo and change the eye color",
-          "Try as many shades as you like on the same photo",
-          "Adjust it while you see the result"
+          "Pick a photo and the app finds the eyes for you",
+          "Try different shades and fine-tune them while you see the result",
+          "Save in full resolution"
         ]
       },
       {
-        "title": "Make it yours",
+        "title": "A natural look",
         "items": [
-          "Natural blues, greens, hazels, browns and grays, plus fantasy shades and cat eyes",
-          "Fine-tune intensity, iris texture, saturation and the outer ring",
-          "Save favorite looks with their settings and reuse them"
+          "The color stays with your eyes as you move and blink",
+          "Your pupils, eyelids and light reflections stay in place",
+          "Adjust intensity, saturation, iris texture and the outer ring",
+          "Cat eyes and bold colors for cosplay and parties"
         ]
       },
       {
         "title": "Save and share",
         "items": [
-          "Keep the original proportions or pick a size for Instagram, TikTok, Facebook, Stories or square posts",
-          "Before-and-after and reveal videos with Pro",
-          "A new featured look every day in The Daily Edit"
+          "Sizes for Instagram, Facebook, Stories, TikTok and square posts",
+          "Before-and-after pictures, shade cards and short Reveal videos with Pro",
+          "Save your favorite looks and use them again"
         ]
       }
     ],
     "faq": [
       {
         "q": "Which app can change my eye color live on camera?",
-        "a": "Eye Color Cam does. Open Live Studio, pick a shade and the new color follows your eyes in real time. You can take a photo or record a video of the look."
+        "a": "Eye Color Cam does, on iPhone and iPad. Open the app, pick one of 70 shades and see it on your own eyes right away. You can take a photo or record a video of the look."
       },
       {
         "q": "Can I change my eye color in a photo?",
-        "a": "Yes. Open Photo Studio, choose a photo and pick a color. You can adjust the intensity, iris texture and saturation before you save it."
+        "a": "Yes. Choose a photo, pick a shade and adjust the intensity, iris texture and saturation. Then save it in full resolution or in a size made for social media."
+      },
+      {
+        "q": "Can I change my eye color in a video?",
+        "a": "Yes. Record a video with the live camera and your new eye color stays on while you move. The app doesn't edit videos you've already recorded."
       },
       {
         "q": "Can I preview colored contacts before I buy them?",
-        "a": "You can see how a colored-contacts look could appear on your own eyes, in natural blues, greens, hazels, browns and grays. Eye Color Cam shows a color effect, not specific lens brands, so check fit and prescription with an eye care professional."
+        "a": "Yes, to see which color suits you. Eye Color Cam shows a color effect, not a specific lens brand, so check fit and prescription with an eye care professional."
       },
       {
         "q": "Is Eye Color Cam free?",
-        "a": "Eye Color Cam is free to download and includes live and photo eye color changes with a selection of shades. Eye Color Cam Pro costs $1.99 a month or $9.99 a year in the US and unlocks every color, a different color for each eye and exports without the watermark."
+        "a": "It's free to download. You can try every shade live for free, and take photos and videos with 8 of them. Free photos and videos have a small watermark."
       },
       {
-        "q": "Are my photos uploaded anywhere?",
-        "a": "No. Everything happens on your iPhone or iPad, and your camera feed and photos aren't uploaded."
+        "q": "How much does Eye Color Cam Pro cost?",
+        "a": "In the US, Pro costs $1.99 a month, $9.99 a year, or $29.99 once for Lifetime. Prices in other countries are shown in the app before you buy."
+      },
+      {
+        "q": "Is there a version without a subscription?",
+        "a": "Yes. Lifetime Pro is a one-time purchase. You pay once and it doesn't renew."
       },
       {
         "q": "Can each eye have a different color?",
         "a": "Yes, with Eye Color Cam Pro you can give each eye its own color."
+      },
+      {
+        "q": "Are my photos uploaded anywhere?",
+        "a": "No. Everything happens on your iPhone or iPad, and your photos and videos aren't uploaded."
+      },
+      {
+        "q": "What's new in Eye Color Cam 4.0?",
+        "a": "A new design that opens right on the camera, more natural eye colors that stay steadier in low light, live compare, the back camera, a timer and zoom, a one-time Lifetime purchase, and 32 languages."
       }
     ],
     "offers": [
@@ -113,10 +139,15 @@
         "name": "Eye Color Cam Pro, yearly",
         "price": "9.99",
         "currency": "USD"
+      },
+      {
+        "name": "Eye Color Cam Pro, lifetime",
+        "price": "29.99",
+        "currency": "USD"
       }
     ],
     "title": "Eye Color Cam: Eye Color Changer for iPhone and iPad",
-    "metaDescription": "Change your eye color live on camera or in any photo with Eye Color Cam for iPhone and iPad. Preview a colored-contacts look. Runs on your device."
+    "metaDescription": "Change your eye color live on camera, in videos or in any photo. Try 70 shades and preview a colored-contacts look on iPhone and iPad. No ads."
   },
   "matchflare": {
     "updated": "2026-12-19",

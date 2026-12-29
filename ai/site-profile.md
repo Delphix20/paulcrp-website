@@ -114,9 +114,9 @@ Paul CRP creates thoughtful iOS applications, smart tools, wellness and producti
 
 ### Eye Color Cam
 
-- **Description:** Transform your eye color instantly with AR. Choose from 30 shades and textures to create realistic color changes and explore your perfect look.
+- **Description:** Eye Color Cam is an eye color changer for iPhone and iPad. Try 70 eye colors live on your camera, record videos, or change the eye color in any photo.
 - **Canonical page:** https://paulcrp.com/apps/eye-color-cam/
-- **App Store:** https://apps.apple.com/app/eye-color-cam-live-filters/id6752640752
+- **App Store:** https://apps.apple.com/app/eye-color-changer-cam-filters/id6752640752
 - **Operating system:** iOS
 - **Category:** Photo & Video
 - **Price:** 0 USD
